@@ -1,1168 +1,844 @@
-<!DOCTYPE html>
+<!doctype html>
 <html data-theme="light" lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width,initial-scale=1" name="viewport"/>
-  <meta content="Anuj Verma — Cloud Computing student at Sheridan College seeking Summer 2027 Cloud Engineering co-op and internship opportunities. AWS, Kubernetes, Terraform and automation projects." name="description"/>
-  <meta content="#F6F7F3" name="theme-color"/>
-  <title>
-   Anuj Verma | Cloud Engineering Portfolio
-  </title>
-  <link href="https://fonts.googleapis.com" rel="preconnect"/>
-  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-  <link href="css/styles.css" rel="stylesheet"/>
- </head>
- <body>
-  <a class="skip" href="#main">
-   Skip to main content
-  </a>
-  <div class="navshell">
-   <nav aria-label="Main navigation" class="wrap">
-    <a class="brand" href="#top">
-     <span class="brandmark">
-      AV
-     </span>
-     <span>
-      Anuj Verma
-     </span>
-    </a>
-    <div class="navlinks">
-     <a href="#projects">
-      Projects
-     </a>
-     <a href="#skills">
-      Skills
-     </a>
-     <a href="#about">
-      About
-     </a>
-     <a href="#archive">
-      More work
-     </a>
-     <button aria-label="Switch to dark mode" class="theme-select" id="theme" title="Toggle colour theme" type="button">
-      ☾
-     </button>
-    </div>
-   </nav>
-  </div>
-  <main class="wrap" id="main">
-   <header class="hero" id="top">
-    <div aria-hidden="true" class="atmosphere">
-     <div class="mist">
-     </div>
-     <div class="mist second">
-     </div>
-     <img alt="" aria-hidden="true" class="contours" src="assets/backgrounds/contours.svg"/>
-    </div>
-    <div class="intro">
-     <div class="availability">
-      <span class="dot">
-      </span>
-      Seeking Summer 2027 Co-op / Internship
-     </div>
-     <p class="mono">
-      Computer Science · Cloud Computing
-     </p>
-     <h1>
-      Anuj Verma
-      <span>
-       Aspiring Cloud Engineer
-      </span>
-     </h1>
-     <p class="lead">
-      Computer Science student specializing in Cloud Computing at Sheridan College, with practical experience in AWS infrastructure, Linux, Kubernetes, Terraform and CI/CD automation. I bring a professional background in telecommunications, networking and technical support, and I’m focused on building secure, scalable and reliable cloud systems.
-     </p>
-     <div class="actions">
-      <a class="btn primary" href="#projects">
-       Explore projects ↓
-      </a>
-      <a class="btn" href="https://github.com/CloudDevAJ">
-       GitHub profile ↗
-      </a>
-     </div>
-    </div>
-    <aside aria-labelledby="profile-title" class="quick-profile">
-     <h2 id="profile-title">
-      At a glance
-     </h2>
-     <dl class="profile-list">
-      <div>
-       <dt>
-        Education
-       </dt>
-       <dd>
-        Sheridan College · Computer Science
-       </dd>
-      </div>
-      <div>
-       <dt>
-        Specialization
-       </dt>
-       <dd>
-        Cloud Computing
-       </dd>
-      </div>
-      <div>
-       <dt>
-        Certification
-       </dt>
-       <dd>
-        CompTIA A+
-       </dd>
-      </div>
-      <div>
-       <dt>
-        Location
-       </dt>
-       <dd>
-        Greater Toronto Area, Canada
-       </dd>
-      </div>
-      <div>
-       <dt>
-        Availability
-       </dt>
-       <dd>
-        Summer 2027 co-op / internship
-       </dd>
-      </div>
-     </dl>
-    </aside>
-   </header>
-   <section class="section" id="projects">
-    <div class="sectiontop">
-     <div>
-      <span class="mono">
-       Featured projects
-      </span>
-      <h2>
-       Systems I've built.
-      </h2>
-     </div>
-     <p class="sub">
-      Explore the architecture, implementation and testing evidence behind six cloud and infrastructure projects.
-     </p>
-    </div>
-    <div aria-label="Filter projects" class="filters">
-     <button aria-pressed="true" class="filter" data-filter="all">
-      All projects
-     </button>
-     <button aria-pressed="false" class="filter" data-filter="cloud">
-      Cloud &amp; serverless
-     </button>
-     <button aria-pressed="false" class="filter" data-filter="containers">
-      Containers
-     </button>
-     <button aria-pressed="false" class="filter" data-filter="iac">
-      Infrastructure as Code
-     </button>
-    </div>
-    <p id="filter-status" role="status">
-     Showing 6 of 6 featured projects
-    </p>
-    <div class="projects">
-     <article class="project" data-category="cloud">
-      <button aria-label="Explore architecture of MicroJournal" class="visual open-project" data-project="microjournal">
-       <img alt="MicroJournal application preview" class="evidence-thumb" decoding="async" loading="lazy" src="https://raw.githubusercontent.com/CloudDevAJ/microblog-floci/main/screenshots/frontend-image-post.png"/>
-       <img alt="Conceptual serverless architecture with API Gateway, Lambda, DynamoDB, S3 and notifications" class="diagram-asset thumb-fallback" hidden="" src="assets/diagrams/microjournal.svg"/>
-       <span aria-hidden="true" class="expand">
-        ↗ Expand
-       </span>
-      </button>
-      <div class="projectbody">
-       <div class="projectmeta">
-        <span class="env">
-         Local AWS emulation
-        </span>
-       </div>
-       <h3>
-        MicroJournal
-       </h3>
-       <p>
-        A microblogging application with personalized timelines, image uploads and asynchronous activity notifications.
-       </p>
-       <div class="proof">
-        DynamoDB GSI queries · presigned S3 URLs · SQS/SNS events
-       </div>
-       <div class="stack">
-        <span>
-         Python
-        </span>
-        <span>
-         Lambda
-        </span>
-        <span>
-         DynamoDB
-        </span>
-        <span>
-         S3
-        </span>
-        <span>
-         API Gateway
-        </span>
-       </div>
-       <div class="cardactions">
-        <button class="open-project" data-project="microjournal">
-         Architecture &amp; details ↗
-        </button>
-        <a href="https://github.com/CloudDevAJ/microblog-floci">
-         Code ↗
-        </a>
-       </div>
-      </div>
-     </article>
-     <article class="project" data-category="cloud">
-      <button aria-label="Explore architecture of ACE Cloud Explorer" class="visual open-project" data-project="ace">
-       <img alt="ACE Cloud Explorer architecture or testing evidence" class="architecture-thumb" decoding="async" loading="lazy" src="https://raw.githubusercontent.com/CloudDevAJ/ace-Cloud-Explorer/main/architecture/architecture.png"/>
-       <img alt="Conceptual VPC diagram: public EC2 accesses S3 and private EC2 through SSH" class="diagram-asset thumb-fallback" hidden="" src="assets/diagrams/ace.svg"/>
-       <span aria-hidden="true" class="expand">
-        ↗ Expand
-       </span>
-      </button>
-      <div class="projectbody">
-       <div class="projectmeta">
-        <span class="env">
-         AWS lab deployment · Academic group project
-        </span>
-       </div>
-       <h3>
-        ACE Cloud Explorer
-       </h3>
-       <p>
-        A PHP service explorer hosted on EC2 with public/private subnets, IAM-based S3 access and controlled SSH access.
-       </p>
-       <div class="proof">
-        VPC segmentation · IAM instance profile · bastion access
-       </div>
-       <div class="stack">
-        <span>
-         AWS
-        </span>
-        <span>
-         EC2
-        </span>
-        <span>
-         VPC
-        </span>
-        <span>
-         IAM
-        </span>
-        <span>
-         S3
-        </span>
-        <span>
-         PHP
-        </span>
-       </div>
-       <div class="cardactions">
-        <button class="open-project" data-project="ace">
-         Architecture &amp; details ↗
-        </button>
-        <a href="https://github.com/CloudDevAJ/ace-Cloud-Explorer">
-         Code ↗
-        </a>
-       </div>
-      </div>
-     </article>
-     <article class="project" data-category="containers">
-      <button aria-label="Explore architecture of Kubernetes E-Commerce" class="visual open-project" data-project="kube">
-       <img alt="Conceptual Kubernetes diagram: frontend connects to product and order services; order service connects to PostgreSQL and persistent volume" class="diagram-asset" src="assets/diagrams/kube.svg"/>
-       <span aria-hidden="true" class="expand">
-        ↗ Expand
-       </span>
-      </button>
-      <div class="projectbody">
-       <div class="projectmeta">
-        <span class="env">
-         Local Kubernetes
-        </span>
-       </div>
-       <h3>
-        Kubernetes E-Commerce
-       </h3>
-       <p>
-        Independent frontend, product and order services with internal DNS, PostgreSQL persistence and Pod recovery.
-       </p>
-       <div class="proof">
-        Independent scaling · readiness/liveness probes · PVC persistence
-       </div>
-       <div class="stack">
-        <span>
-         Kubernetes
-        </span>
-        <span>
-         Docker
-        </span>
-        <span>
-         Flask
-        </span>
-        <span>
-         PostgreSQL
-        </span>
-       </div>
-       <div class="cardactions">
-        <button class="open-project" data-project="kube">
-         Architecture &amp; details ↗
-        </button>
-        <a href="https://github.com/CloudDevAJ/kubernetes-ecommerce-microservices">
-         Code ↗
-        </a>
-       </div>
-      </div>
-     </article>
-     <article class="project" data-category="iac">
-      <button aria-label="Explore architecture of Terraform Task Tracker" class="visual open-project" data-project="terraform">
-       <img alt="Terraform Task Tracker architecture or testing evidence" class="architecture-thumb" decoding="async" loading="lazy" src="https://raw.githubusercontent.com/CloudDevAJ/terraform-floci-task-tracker/main/docs/architecture.png"/>
-       <img alt="Conceptual Terraform provisioning diagram" class="diagram-asset thumb-fallback" hidden="" src="assets/diagrams/terraform.svg"/>
-       <span aria-hidden="true" class="expand">
-        ↗ Expand
-       </span>
-      </button>
-      <div class="projectbody">
-       <div class="projectmeta">
-        <span class="env">
-         Local AWS emulation
-        </span>
-       </div>
-       <h3>
-        Terraform Task Tracker
-       </h3>
-       <p>
-        Declarative provisioning of five AWS-style resources, with variables, outputs, state inspection and lifecycle exercises.
-       </p>
-       <div class="proof">
-        5 resources · plan/apply/update/destroy
-       </div>
-       <div class="stack">
-        <span>
-         Terraform
-        </span>
-        <span>
-         HCL
-        </span>
-        <span>
-         AWS provider
-        </span>
-        <span>
-         Floci
-        </span>
-       </div>
-       <div class="cardactions">
-        <button class="open-project" data-project="terraform">
-         Architecture &amp; details ↗
-        </button>
-        <a href="https://github.com/CloudDevAJ/terraform-floci-task-tracker">
-         Code ↗
-        </a>
-       </div>
-      </div>
-     </article>
-     <article class="project" data-category="cloud">
-      <button aria-label="Explore architecture of Event-Driven Order System" class="visual open-project" data-project="orders">
-       <img alt="Event-Driven Order System architecture or testing evidence" class="architecture-thumb" decoding="async" loading="lazy" src="https://raw.githubusercontent.com/CloudDevAJ/ecommerce-order-system/main/docs/architecture.png"/>
-       <img alt="Conceptual order pipeline with dead-letter queue" class="diagram-asset thumb-fallback" hidden="" src="assets/diagrams/orders.svg"/>
-       <span aria-hidden="true" class="expand">
-        ↗ Expand
-       </span>
-      </button>
-      <div class="projectbody">
-       <div class="projectmeta">
-        <span class="env">
-         Local AWS emulation
-        </span>
-       </div>
-       <h3>
-        Event-Driven Order System
-       </h3>
-       <p>
-        An order API that separates request handling from background processing using queues, notifications and a dead-letter queue.
-       </p>
-       <div class="proof">
-        PENDING → CONFIRMED · SNS fan-out · DLQ configuration
-       </div>
-       <div class="stack">
-        <span>
-         Python
-        </span>
-        <span>
-         Lambda
-        </span>
-        <span>
-         SQS
-        </span>
-        <span>
-         SNS
-        </span>
-        <span>
-         DynamoDB
-        </span>
-       </div>
-       <div class="cardactions">
-        <button class="open-project" data-project="orders">
-         Architecture &amp; details ↗
-        </button>
-        <a href="https://github.com/CloudDevAJ/ecommerce-order-system">
-         Code ↗
-        </a>
-       </div>
-      </div>
-     </article>
-     <article class="project" data-category="containers">
-      <button aria-label="Explore architecture of Kubernetes Auto Scaling" class="visual open-project" data-project="hpa">
-       <img alt="Kubernetes Auto Scaling architecture or testing evidence" class="evidence-thumb" decoding="async" loading="lazy" src="https://raw.githubusercontent.com/CloudDevAJ/k8s-auto-scaling-lab/main/screenshots/Automatic_scaling_metrics.jpg"/>
-       <img alt="Conceptual autoscaling feedback loop" class="diagram-asset thumb-fallback" hidden="" src="assets/diagrams/hpa.svg"/>
-       <span aria-hidden="true" class="expand">
-        ↗ Expand
-       </span>
-      </button>
-      <div class="projectbody">
-       <div class="projectmeta">
-        <span class="env">
-         Local Kubernetes
-        </span>
-       </div>
-       <h3>
-        Kubernetes Auto Scaling
-       </h3>
-       <p>
-        CPU-based horizontal autoscaling of a Flask workload, including load generation and interpretation of performance results.
-       </p>
-       <div class="proof">
-        Observed 1 → 5 Pods and scale-down · 50% CPU target
-       </div>
-       <div class="stack">
-        <span>
-         Kubernetes
-        </span>
-        <span>
-         HPA
-        </span>
-        <span>
-         Metrics Server
-        </span>
-        <span>
-         Python
-        </span>
-       </div>
-       <div class="cardactions">
-        <button class="open-project" data-project="hpa">
-         Architecture &amp; details ↗
-        </button>
-        <a href="https://github.com/CloudDevAJ/k8s-auto-scaling-lab">
-         Code ↗
-        </a>
-       </div>
-      </div>
-     </article>
-    </div>
-   </section>
-   <section class="section" id="skills">
-    <div class="sectiontop">
-     <div>
-      <span class="mono">
-       Technical toolkit
-      </span>
-      <h2>
-       Skills &amp; technologies.
-      </h2>
-     </div>
-     <p class="sub">
-      Technologies applied across cloud infrastructure, distributed systems, automation and hands-on engineering projects.
-     </p>
-    </div>
-    <div class="skills">
-     <article class="skill">
-      <div aria-hidden="true" class="skillicon">
-       <img alt="" src="assets/icons/cloud.svg"/>
-      </div>
-      <div>
-       <h3>
-        Cloud computing &amp; serverless
-       </h3>
-       <p>
-        AWS infrastructure, application integration and event-driven services.
-       </p>
-       <div class="stack">
-        <span>
-         AWS
-        </span>
-        <span>
-         EC2
-        </span>
-        <span>
-         VPC
-        </span>
-        <span>
-         S3
-        </span>
-        <span>
-         IAM
-        </span>
-        <span>
-         Lambda
-        </span>
-        <span>
-         API Gateway
-        </span>
-        <span>
-         DynamoDB
-        </span>
-        <span>
-         SQS
-        </span>
-        <span>
-         SNS
-        </span>
-        <span>
-         SSM
-        </span>
-        <span>
-         CloudFormation
-        </span>
-        <span>
-         Elastic Load Balancing
-        </span>
-        <span>
-         Auto Scaling Groups
-        </span>
-       </div>
-      </div>
-     </article>
-     <article class="skill">
-      <div aria-hidden="true" class="skillicon">
-       <img alt="" src="assets/icons/boxes.svg"/>
-      </div>
-      <div>
-       <h3>
-        Containers &amp; orchestration
-       </h3>
-       <p>
-        Containerized applications, service discovery, scaling and persistent storage.
-       </p>
-       <div class="stack">
-        <span>
-         Docker
-        </span>
-        <span>
-         Docker Compose
-        </span>
-        <span>
-         Kubernetes
-        </span>
-        <span>
-         kubectl
-        </span>
-        <span>
-         HPA
-        </span>
-        <span>
-         Metrics Server
-        </span>
-        <span>
-         Persistent Volumes
-        </span>
-        <span>
-         Health Probes
-        </span>
-       </div>
-      </div>
-     </article>
-     <article class="skill">
-      <div aria-hidden="true" class="skillicon">
-       <img alt="" src="assets/icons/layers.svg"/>
-      </div>
-      <div>
-       <h3>
-        Infrastructure as Code
-       </h3>
-       <p>
-        Declarative provisioning, infrastructure lifecycle and virtual machine automation.
-       </p>
-       <div class="stack">
-        <span>
-         Terraform
-        </span>
-        <span>
-         HCL
-        </span>
-        <span>
-         Terraform State
-        </span>
-        <span>
-         Vagrant
-        </span>
-        <span>
-         VirtualBox
-        </span>
-       </div>
-      </div>
-     </article>
-     <article class="skill">
-      <div aria-hidden="true" class="skillicon">
-       <img alt="" src="assets/icons/git-branch.svg"/>
-      </div>
-      <div>
-       <h3>
-        DevOps &amp; CI/CD
-       </h3>
-       <p>
-        Version control, workflow automation and container image publishing.
-       </p>
-       <div class="stack">
-        <span>
-         Git
-        </span>
-        <span>
-         GitHub
-        </span>
-        <span>
-         GitHub Actions
-        </span>
-        <span>
-         Docker Hub
-        </span>
-        <span>
-         Build Automation
-        </span>
-        <span>
-         YAML
-        </span>
-       </div>
-      </div>
-     </article>
-     <article class="skill">
-      <div aria-hidden="true" class="skillicon">
-       <img alt="" src="assets/icons/code.svg"/>
-      </div>
-      <div>
-       <h3>
-        Programming &amp; scripting
-       </h3>
-       <p>
-        Application development, infrastructure scripts and API integration.
-       </p>
-       <div class="stack">
-        <span>
-         Python fundamentals
-        </span>
-        <span>
-         Bash fundamentals
-        </span>
-        <span>
-         PowerShell cmdlets
-        </span>
-        <span>
-         PHP
-        </span>
-        <span>
-         JavaScript
-        </span>
-        <span>
-         HTML
-        </span>
-        <span>
-         CSS
-        </span>
-        <span>
-         JSON
-        </span>
-        <span>
-         FastAPI
-        </span>
-       </div>
-      </div>
-     </article>
-     <article class="skill">
-      <div aria-hidden="true" class="skillicon">
-       <img alt="" src="assets/icons/terminal.svg"/>
-      </div>
-      <div>
-       <h3>
-        Linux &amp; systems
-       </h3>
-       <p>
-        Server configuration, command-line operations and service management.
-       </p>
-       <div class="stack">
-        <span>
-         Ubuntu
-        </span>
-        <span>
-         Linux CLI
-        </span>
-        <span>
-         SSH
-        </span>
-        <span>
-         systemd
-        </span>
-        <span>
-         Apache
-        </span>
-        <span>
-         WSL2
-        </span>
-        <span>
-         Virtual Machines
-        </span>
-       </div>
-      </div>
-     </article>
-     <article class="skill">
-      <div aria-hidden="true" class="skillicon">
-       <img alt="" src="assets/icons/shield.svg"/>
-      </div>
-      <div>
-       <h3>
-        Networking &amp; security
-       </h3>
-       <p>
-        Network segmentation, connectivity and access control.
-       </p>
-       <div class="stack">
-        <span>
-         TCP/IP
-        </span>
-        <span>
-         DNS
-        </span>
-        <span>
-         Subnets
-        </span>
-        <span>
-         Routing
-        </span>
-        <span>
-         NAT
-        </span>
-        <span>
-         Security Groups
-        </span>
-        <span>
-         Bastion Hosts
-        </span>
-        <span>
-         IAM Roles
-        </span>
-        <span>
-         Kubernetes Secrets
-        </span>
-       </div>
-      </div>
-     </article>
-     <article class="skill">
-      <div aria-hidden="true" class="skillicon">
-       <img alt="" src="assets/icons/database.svg"/>
-      </div>
-      <div>
-       <h3>
-        Databases &amp; APIs
-       </h3>
-       <p>
-        Data storage, backend services and programmatic cloud access.
-       </p>
-       <div class="stack">
-        <span>
-         PostgreSQL
-        </span>
-        <span>
-         MySQL
-        </span>
-        <span>
-         DynamoDB
-        </span>
-        <span>
-         SQL
-        </span>
-        <span>
-         REST APIs
-        </span>
-        <span>
-         Flask
-        </span>
-        <span>
-         Express.js
-        </span>
-        <span>
-         Boto3
-        </span>
-        <span>
-         Postman
-        </span>
-       </div>
-      </div>
-     </article>
-     <article class="skill">
-      <div aria-hidden="true" class="skillicon">
-       <img alt="" src="assets/icons/activity.svg"/>
-      </div>
-      <div>
-       <h3>
-        Monitoring &amp; testing
-       </h3>
-       <p>
-        Resource metrics, application validation and troubleshooting.
-       </p>
-       <div class="stack">
-        <span>
-         Kubernetes Metrics
-        </span>
-        <span>
-         Container Logs
-        </span>
-        <span>
-         Load Testing
-        </span>
-        <span>
-         Python unittest
-        </span>
-        <span>
-         Mocking
-        </span>
-        <span>
-         API Testing
-        </span>
-        <span>
-         Troubleshooting
-        </span>
-        <span>
-         Technical Documentation
-        </span>
-       </div>
-      </div>
-     </article>
-     <article class="skill">
-      <div aria-hidden="true" class="skillicon">
-       <img alt="" src="assets/icons/wrench.svg"/>
-      </div>
-      <div>
-       <h3>
-        Development tools
-       </h3>
-       <p>
-        Local development, cloud emulation and technical documentation.
-       </p>
-       <div class="stack">
-        <span>
-         VS Code
-        </span>
-        <span>
-         AWS CLI
-        </span>
-        <span>
-         Floci
-        </span>
-        <span>
-         Docker Desktop
-        </span>
-        <span>
-         draw.io
-        </span>
-        <span>
-         GitHub Pages
-        </span>
-       </div>
-      </div>
-     </article>
-     <article class="skill">
-      <div aria-hidden="true" class="skillicon">
-       <img alt="" src="assets/icons/support.svg"/>
-      </div>
-      <div>
-       <h3>
-        IT support &amp; service operations
-       </h3>
-       <p>
-        Professional user support, equipment diagnostics and technical documentation.
-       </p>
-       <div class="stack">
-        <span>
-         Microsoft 365
-        </span>
-        <span>
-         Outlook
-        </span>
-        <span>
-         OneDrive
-        </span>
-        <span>
-         Account Access
-        </span>
-        <span>
-         Hardware Diagnostics
-        </span>
-        <span>
-         Network Installation
-        </span>
-        <span>
-         Knowledge Articles
-        </span>
-        <span>
-         Intune (theory)
-        </span>
-       </div>
-      </div>
-     </article>
-    </div>
-   </section>
-   <section class="section" id="about">
-    <div class="sectiontop">
-     <div>
-      <span class="mono">
-       Experience &amp; education
-      </span>
-      <h2>
-       From networks to cloud.
-      </h2>
-     </div>
-    </div>
-    <div class="background">
-     <article class="bio">
-      <h3>
-       From technical support to cloud engineering.
-      </h3>
-      <p>
-       My professional experience in telecommunications and IT support includes network installation, equipment diagnostics, connectivity troubleshooting and Microsoft 365 support. I returned to Sheridan College to build on that foundation through cloud infrastructure, automation and distributed systems projects.
-      </p>
-      <p>
-       I'm seeking a Summer 2027 co-op or internship in cloud engineering, infrastructure, DevOps or cloud operations, where I can contribute while learning from an experienced team.
-      </p>
-      <div class="actions">
-       <a class="btn" href="https://github.com/CloudDevAJ">
-        View GitHub ↗
-       </a>
-      </div>
-     </article>
-     <div class="timeline">
-      <article>
-       <div class="mono">
-        Currently pursuing
-       </div>
-       <h3>
-        Bachelor of Computer Science
-       </h3>
-       <p>
-        Sheridan College · Degree Completion · Cloud Computing specialization
-       </p>
-      </article>
-      <article>
-       <div class="mono">
-        May 2024 – July 2025
-       </div>
-       <h3>
-        Technical Support Representative
-       </h3>
-       <p>
-        Kelly Services · Microsoft 365 support, device diagnostics, connectivity troubleshooting and knowledge articles.
-       </p>
-      </article>
-      <article>
-       <div class="mono">
-        March 2021 – April 2024
-       </div>
-       <h3>
-        Telecommunications Maintenance Technician (Network Support)
-       </h3>
-       <p>
-        Wirecomm Systems Inc. · Network installation, equipment diagnostics, performance testing and service restoration.
-       </p>
-      </article>
-      <article>
-       <div class="mono">
-        Completed · 2020
-       </div>
-       <h3>
-        Computer Systems Technician – Software Engineering (Honours)
-       </h3>
-       <p>
-        Sheridan College
-       </p>
-      </article>
-      <article>
-       <div class="mono">
-        Certification
-       </div>
-       <h3>
-        CompTIA A+
-       </h3>
-       <p>
-        CompTIA A+ · Valid through 2028
-       </p>
-      </article>
-     </div>
-    </div>
-   </section>
-   <section class="section" id="archive">
-    <div class="sectiontop">
-     <div>
-      <span class="mono">
-       Additional work
-      </span>
-      <h2>
-       More hands-on projects.
-      </h2>
-     </div>
-     <p class="sub">
-      Supporting work in virtualization, Python automation, container delivery and cloud fundamentals.
-     </p>
-    </div>
-    <div class="archive">
-     <a href="https://github.com/CloudDevAJ/vagrant-three-tier-app">
-      <span class="mono">
-       ↗
-      </span>
-      <strong>
-       Vagrant Three-Tier Application
-      </strong>
-      <span class="desc">
-       Multi-VM provisioning and networking
-      </span>
-      <span aria-hidden="true" class="arrow">
-       ↗
-      </span>
-     </a>
-     <a href="https://github.com/CloudDevAJ/floci-cloud-storage-manager">
-      <span class="mono">
-       ↗
-      </span>
-      <strong>
-       Cloud Storage Manager
-      </strong>
-      <span class="desc">
-       Python CLI, Boto3 and unit tests
-      </span>
-      <span aria-hidden="true" class="arrow">
-       ↗
-      </span>
-     </a>
-     <a href="https://github.com/CloudDevAJ/nodejs-container-app">
-      <span class="mono">
-       ↗
-      </span>
-      <strong>
-       Node.js Container App
-      </strong>
-      <span class="desc">
-       Docker image builds and publishing
-      </span>
-      <span aria-hidden="true" class="arrow">
-       ↗
-      </span>
-     </a>
-     <a href="https://github.com/CloudDevAJ/k8s-flask-deployment">
-      <span class="mono">
-       ↗
-      </span>
-      <strong>
-       Kubernetes Flask Deployment
-      </strong>
-      <span class="desc">
-       Rollouts, rollback and self-healing
-      </span>
-      <span aria-hidden="true" class="arrow">
-       ↗
-      </span>
-     </a>
-     <a href="https://github.com/CloudDevAJ/aws-local-cloud-emulation">
-      <span class="mono">
-       ↗
-      </span>
-      <strong>
-       AWS Local Cloud Emulation
-      </strong>
-      <span class="desc">
-       AWS CLI and SDK fundamentals
-      </span>
-      <span aria-hidden="true" class="arrow">
-       ↗
-      </span>
-     </a>
-    </div>
-   </section>
-   <section aria-label="Co-op availability" class="section contact">
-    <div>
-     <div class="mono" style="color:var(--secondary);margin-bottom:7px">
-      Summer 2027
-     </div>
-     <h2>
-      Open to cloud co-op opportunities.
-     </h2>
-     <p>
-      Explore my repositories, implementation notes and learning outcomes.
-     </p>
-    </div>
-    <div class="actions">
-     <a class="btn primary" href="https://github.com/CloudDevAJ">
-      GitHub ↗
-     </a>
-    </div>
-   </section>
-  </main>
-  <footer class="footer wrap">
-   <span>
-    © 2026 Anuj Verma · Cloud Computing Portfolio
-   </span>
-   <a href="#top">
-    Back to top ↑
-   </a>
-  </footer>
-  <dialog aria-labelledby="dialog-title" id="project-dialog">
-   <div class="dialoghead">
-    <div>
-     <p class="mono" id="dialog-env">
-     </p>
-     <h2 id="dialog-title">
-      Project architecture
-     </h2>
-    </div>
-    <button aria-label="Close project details" class="close" id="close-dialog">
-     ×
-    </button>
-   </div>
-   <div class="dialogbody">
-    <div aria-label="Project views" class="tabs">
-     <button aria-pressed="true" class="view-tab" data-view="architecture">
-      Architecture
-     </button>
-     <button aria-pressed="false" class="view-tab" data-view="evidence">
-      Testing / preview
-     </button>
-     <div aria-label="Diagram zoom" class="zoom">
-      <button aria-label="Zoom out" id="zoom-out">
-       −
-      </button>
-      <button aria-label="Reset zoom" id="zoom-reset">
-       100%
-      </button>
-      <button aria-label="Zoom in" id="zoom-in">
-       +
-      </button>
-     </div>
-    </div>
-    <div class="viewer" id="viewer">
-    </div>
-    <p class="viewer-note" id="viewer-note" role="status">
-    </p>
-    <p class="detail" id="dialog-detail">
-    </p>
-    <div class="limitation">
-     <strong>
-      Scope &amp; limitations:
-     </strong>
-     <span id="dialog-limit">
-     </span>
-    </div>
-    <div class="dialoglinks">
-     <a href="https://github.com/CloudDevAJ" id="dialog-repo">
-      View repository ↗
-     </a>
-     <a hidden="" href="https://github.com/CloudDevAJ" id="image-source" rel="noopener" target="_blank">
-      Open original image ↗
-     </a>
-    </div>
-   </div>
-  </dialog>
-  <script defer="True" src="js/main.js">
-  </script>
- </body>
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width,initial-scale=1" name="viewport" />
+        <meta
+            content="Anuj Verma — Cloud Computing student at Sheridan College seeking Summer 2027 Cloud Engineering co-op and internship opportunities. AWS, Kubernetes, Terraform and automation projects."
+            name="description"
+        />
+        <meta content="#F6F7F3" name="theme-color" />
+        <title>Anuj Verma | Cloud Engineering Portfolio</title>
+        <link href="https://fonts.googleapis.com" rel="preconnect" />
+        <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+        <link href="css/styles.css" rel="stylesheet" />
+        <link rel="icon" type="image/webp" href="assets/icons/avatar.webp" />
+    </head>
+    <body>
+        <a class="skip" href="#main"> Skip to main content </a>
+        <div class="navshell">
+            <nav aria-label="Main navigation" class="wrap">
+                <a class="brand" href="#top">
+                    <img
+                        class="brand-avatar"
+                        src="assets/icons/avatar.webp"
+                        alt="Anuj Verma"
+                        width="48"
+                        height="48"
+                    />
+                    <span> Anuj Verma </span>
+                </a>
+                <div class="navlinks">
+                    <a href="#projects"> Projects </a>
+                    <a href="#skills"> Skills </a>
+                    <a href="#about"> About </a>
+                    <a href="#archive"> More work </a>
+                    <button
+                        aria-label="Switch to dark mode"
+                        class="theme-select"
+                        id="theme"
+                        title="Toggle colour theme"
+                        type="button"
+                    >
+                        ☾
+                    </button>
+                </div>
+            </nav>
+        </div>
+        <main class="wrap" id="main">
+            <header class="hero" id="top">
+                <div aria-hidden="true" class="atmosphere">
+                    <div class="mist"></div>
+                    <div class="mist second"></div>
+                    <img
+                        alt=""
+                        aria-hidden="true"
+                        class="contours"
+                        src="assets/backgrounds/contours.svg"
+                    />
+                </div>
+                <div class="intro">
+                    <div class="availability">
+                        <span class="dot"> </span>
+                        Seeking Summer 2027 Co-op / Internship
+                    </div>
+                    <p class="mono">Computer Science · Cloud Computing</p>
+                    <h1>
+                        Anuj Verma
+                        <span> Aspiring Cloud Engineer </span>
+                    </h1>
+                    <p class="lead">
+                        Computer Science student specializing in Cloud Computing at Sheridan
+                        College, with practical experience in AWS infrastructure, Linux, Kubernetes,
+                        Terraform and CI/CD automation. I bring a professional background in
+                        telecommunications, networking and technical support, and I’m focused on
+                        building secure, scalable and reliable cloud systems.
+                    </p>
+                    <div class="actions">
+                        <a class="btn primary" href="#projects"> Explore projects ↓ </a>
+                        <a class="btn" href="https://github.com/CloudDevAJ"> GitHub profile ↗ </a>
+                    </div>
+                </div>
+                <aside aria-labelledby="profile-title" class="quick-profile">
+                    <h2 id="profile-title">At a glance</h2>
+                    <dl class="profile-list">
+                        <div>
+                            <dt>Education</dt>
+                            <dd>Sheridan College · Computer Science</dd>
+                        </div>
+                        <div>
+                            <dt>Specialization</dt>
+                            <dd>Cloud Computing</dd>
+                        </div>
+                        <div>
+                            <dt>Certification</dt>
+                            <dd>CompTIA A+</dd>
+                        </div>
+                        <div>
+                            <dt>Location</dt>
+                            <dd>Greater Toronto Area, Canada</dd>
+                        </div>
+                        <div>
+                            <dt>Availability</dt>
+                            <dd>Summer 2027 co-op / internship</dd>
+                        </div>
+                    </dl>
+                </aside>
+            </header>
+            <section class="section" id="projects">
+                <div class="sectiontop">
+                    <div>
+                        <span class="mono"> Featured projects </span>
+                        <h2>Systems I've built.</h2>
+                    </div>
+                    <p class="sub">
+                        Explore the architecture, implementation and testing evidence behind six
+                        cloud and infrastructure projects.
+                    </p>
+                </div>
+                <div aria-label="Filter projects" class="filters">
+                    <button aria-pressed="true" class="filter" data-filter="all">
+                        All projects
+                    </button>
+                    <button aria-pressed="false" class="filter" data-filter="cloud">
+                        Cloud &amp; serverless
+                    </button>
+                    <button aria-pressed="false" class="filter" data-filter="containers">
+                        Containers
+                    </button>
+                    <button aria-pressed="false" class="filter" data-filter="iac">
+                        Infrastructure as Code
+                    </button>
+                </div>
+                <p id="filter-status" role="status">Showing 6 of 6 featured projects</p>
+                <div class="projects">
+                    <article class="project" data-category="cloud">
+                        <button
+                            aria-label="Explore architecture of MicroJournal"
+                            class="visual open-project"
+                            data-project="microjournal"
+                        >
+                            <img
+                                alt="MicroJournal application preview"
+                                class="evidence-thumb"
+                                decoding="async"
+                                loading="lazy"
+                                src="https://raw.githubusercontent.com/CloudDevAJ/microblog-floci/main/screenshots/frontend-image-post.png"
+                            />
+                            <img
+                                alt="Conceptual serverless architecture with API Gateway, Lambda, DynamoDB, S3 and notifications"
+                                class="diagram-asset thumb-fallback"
+                                hidden=""
+                                src="assets/diagrams/microjournal.svg"
+                            />
+                            <span aria-hidden="true" class="expand"> ↗ Expand </span>
+                        </button>
+                        <div class="projectbody">
+                            <div class="projectmeta">
+                                <span class="env"> Local AWS emulation </span>
+                            </div>
+                            <h3>MicroJournal</h3>
+                            <p>
+                                A microblogging application with personalized timelines, image
+                                uploads and asynchronous activity notifications.
+                            </p>
+                            <div class="proof">
+                                DynamoDB GSI queries · presigned S3 URLs · SQS/SNS events
+                            </div>
+                            <div class="stack">
+                                <span> Python </span>
+                                <span> Lambda </span>
+                                <span> DynamoDB </span>
+                                <span> S3 </span>
+                                <span> API Gateway </span>
+                            </div>
+                            <div class="cardactions">
+                                <button class="open-project" data-project="microjournal">
+                                    Architecture &amp; details ↗
+                                </button>
+                                <a href="https://github.com/CloudDevAJ/microblog-floci"> Code ↗ </a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project" data-category="cloud">
+                        <button
+                            aria-label="Explore architecture of ACE Cloud Explorer"
+                            class="visual open-project"
+                            data-project="ace"
+                        >
+                            <img
+                                alt="ACE Cloud Explorer architecture or testing evidence"
+                                class="architecture-thumb"
+                                decoding="async"
+                                loading="lazy"
+                                src="https://raw.githubusercontent.com/CloudDevAJ/ace-Cloud-Explorer/main/architecture/architecture.png"
+                            />
+                            <img
+                                alt="Conceptual VPC diagram: public EC2 accesses S3 and private EC2 through SSH"
+                                class="diagram-asset thumb-fallback"
+                                hidden=""
+                                src="assets/diagrams/ace.svg"
+                            />
+                            <span aria-hidden="true" class="expand"> ↗ Expand </span>
+                        </button>
+                        <div class="projectbody">
+                            <div class="projectmeta">
+                                <span class="env">
+                                    AWS lab deployment · Academic group project
+                                </span>
+                            </div>
+                            <h3>ACE Cloud Explorer</h3>
+                            <p>
+                                A PHP service explorer hosted on EC2 with public/private subnets,
+                                IAM-based S3 access and controlled SSH access.
+                            </p>
+                            <div class="proof">
+                                VPC segmentation · IAM instance profile · bastion access
+                            </div>
+                            <div class="stack">
+                                <span> AWS </span>
+                                <span> EC2 </span>
+                                <span> VPC </span>
+                                <span> IAM </span>
+                                <span> S3 </span>
+                                <span> PHP </span>
+                            </div>
+                            <div class="cardactions">
+                                <button class="open-project" data-project="ace">
+                                    Architecture &amp; details ↗
+                                </button>
+                                <a href="https://github.com/CloudDevAJ/ace-Cloud-Explorer">
+                                    Code ↗
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project" data-category="containers">
+                        <button
+                            aria-label="Explore architecture of Kubernetes E-Commerce"
+                            class="visual open-project"
+                            data-project="kube"
+                        >
+                            <img
+                                alt="Conceptual Kubernetes diagram: frontend connects to product and order services; order service connects to PostgreSQL and persistent volume"
+                                class="diagram-asset"
+                                src="assets/diagrams/kube.svg"
+                            />
+                            <span aria-hidden="true" class="expand"> ↗ Expand </span>
+                        </button>
+                        <div class="projectbody">
+                            <div class="projectmeta">
+                                <span class="env"> Local Kubernetes </span>
+                            </div>
+                            <h3>Kubernetes E-Commerce</h3>
+                            <p>
+                                Independent frontend, product and order services with internal DNS,
+                                PostgreSQL persistence and Pod recovery.
+                            </p>
+                            <div class="proof">
+                                Independent scaling · readiness/liveness probes · PVC persistence
+                            </div>
+                            <div class="stack">
+                                <span> Kubernetes </span>
+                                <span> Docker </span>
+                                <span> Flask </span>
+                                <span> PostgreSQL </span>
+                            </div>
+                            <div class="cardactions">
+                                <button class="open-project" data-project="kube">
+                                    Architecture &amp; details ↗
+                                </button>
+                                <a
+                                    href="https://github.com/CloudDevAJ/kubernetes-ecommerce-microservices"
+                                >
+                                    Code ↗
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project" data-category="iac">
+                        <button
+                            aria-label="Explore architecture of Terraform Task Tracker"
+                            class="visual open-project"
+                            data-project="terraform"
+                        >
+                            <img
+                                alt="Terraform Task Tracker architecture or testing evidence"
+                                class="architecture-thumb"
+                                decoding="async"
+                                loading="lazy"
+                                src="https://raw.githubusercontent.com/CloudDevAJ/terraform-floci-task-tracker/main/docs/architecture.png"
+                            />
+                            <img
+                                alt="Conceptual Terraform provisioning diagram"
+                                class="diagram-asset thumb-fallback"
+                                hidden=""
+                                src="assets/diagrams/terraform.svg"
+                            />
+                            <span aria-hidden="true" class="expand"> ↗ Expand </span>
+                        </button>
+                        <div class="projectbody">
+                            <div class="projectmeta">
+                                <span class="env"> Local AWS emulation </span>
+                            </div>
+                            <h3>Terraform Task Tracker</h3>
+                            <p>
+                                Declarative provisioning of five AWS-style resources, with
+                                variables, outputs, state inspection and lifecycle exercises.
+                            </p>
+                            <div class="proof">5 resources · plan/apply/update/destroy</div>
+                            <div class="stack">
+                                <span> Terraform </span>
+                                <span> HCL </span>
+                                <span> AWS provider </span>
+                                <span> Floci </span>
+                            </div>
+                            <div class="cardactions">
+                                <button class="open-project" data-project="terraform">
+                                    Architecture &amp; details ↗
+                                </button>
+                                <a
+                                    href="https://github.com/CloudDevAJ/terraform-floci-task-tracker"
+                                >
+                                    Code ↗
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project" data-category="cloud">
+                        <button
+                            aria-label="Explore architecture of Event-Driven Order System"
+                            class="visual open-project"
+                            data-project="orders"
+                        >
+                            <img
+                                alt="Event-Driven Order System architecture or testing evidence"
+                                class="architecture-thumb"
+                                decoding="async"
+                                loading="lazy"
+                                src="https://raw.githubusercontent.com/CloudDevAJ/ecommerce-order-system/main/docs/architecture.png"
+                            />
+                            <img
+                                alt="Conceptual order pipeline with dead-letter queue"
+                                class="diagram-asset thumb-fallback"
+                                hidden=""
+                                src="assets/diagrams/orders.svg"
+                            />
+                            <span aria-hidden="true" class="expand"> ↗ Expand </span>
+                        </button>
+                        <div class="projectbody">
+                            <div class="projectmeta">
+                                <span class="env"> Local AWS emulation </span>
+                            </div>
+                            <h3>Event-Driven Order System</h3>
+                            <p>
+                                An order API that separates request handling from background
+                                processing using queues, notifications and a dead-letter queue.
+                            </p>
+                            <div class="proof">
+                                PENDING → CONFIRMED · SNS fan-out · DLQ configuration
+                            </div>
+                            <div class="stack">
+                                <span> Python </span>
+                                <span> Lambda </span>
+                                <span> SQS </span>
+                                <span> SNS </span>
+                                <span> DynamoDB </span>
+                            </div>
+                            <div class="cardactions">
+                                <button class="open-project" data-project="orders">
+                                    Architecture &amp; details ↗
+                                </button>
+                                <a href="https://github.com/CloudDevAJ/ecommerce-order-system">
+                                    Code ↗
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project" data-category="containers">
+                        <button
+                            aria-label="Explore architecture of Kubernetes Auto Scaling"
+                            class="visual open-project"
+                            data-project="hpa"
+                        >
+                            <img
+                                alt="Kubernetes Auto Scaling architecture or testing evidence"
+                                class="evidence-thumb"
+                                decoding="async"
+                                loading="lazy"
+                                src="https://raw.githubusercontent.com/CloudDevAJ/k8s-auto-scaling-lab/main/screenshots/Automatic_scaling_metrics.jpg"
+                            />
+                            <img
+                                alt="Conceptual autoscaling feedback loop"
+                                class="diagram-asset thumb-fallback"
+                                hidden=""
+                                src="assets/diagrams/hpa.svg"
+                            />
+                            <span aria-hidden="true" class="expand"> ↗ Expand </span>
+                        </button>
+                        <div class="projectbody">
+                            <div class="projectmeta">
+                                <span class="env"> Local Kubernetes </span>
+                            </div>
+                            <h3>Kubernetes Auto Scaling</h3>
+                            <p>
+                                CPU-based horizontal autoscaling of a Flask workload, including load
+                                generation and interpretation of performance results.
+                            </p>
+                            <div class="proof">
+                                Observed 1 → 5 Pods and scale-down · 50% CPU target
+                            </div>
+                            <div class="stack">
+                                <span> Kubernetes </span>
+                                <span> HPA </span>
+                                <span> Metrics Server </span>
+                                <span> Python </span>
+                            </div>
+                            <div class="cardactions">
+                                <button class="open-project" data-project="hpa">
+                                    Architecture &amp; details ↗
+                                </button>
+                                <a href="https://github.com/CloudDevAJ/k8s-auto-scaling-lab">
+                                    Code ↗
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section class="section" id="skills">
+                <div class="sectiontop">
+                    <div>
+                        <span class="mono"> Technical toolkit </span>
+                        <h2>Skills &amp; technologies.</h2>
+                    </div>
+                    <p class="sub">
+                        Technologies applied across cloud infrastructure, distributed systems,
+                        automation and hands-on engineering projects.
+                    </p>
+                </div>
+                <div class="skills">
+                    <article class="skill">
+                        <div aria-hidden="true" class="skillicon">
+                            <img alt="" src="assets/icons/cloud.svg" />
+                        </div>
+                        <div>
+                            <h3>Cloud computing &amp; serverless</h3>
+                            <p>
+                                AWS infrastructure, application integration and event-driven
+                                services.
+                            </p>
+                            <div class="stack">
+                                <span> AWS </span>
+                                <span> EC2 </span>
+                                <span> VPC </span>
+                                <span> S3 </span>
+                                <span> IAM </span>
+                                <span> Lambda </span>
+                                <span> API Gateway </span>
+                                <span> DynamoDB </span>
+                                <span> SQS </span>
+                                <span> SNS </span>
+                                <span> SSM </span>
+                                <span> CloudFormation </span>
+                                <span> Elastic Load Balancing </span>
+                                <span> Auto Scaling Groups </span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="skill">
+                        <div aria-hidden="true" class="skillicon">
+                            <img alt="" src="assets/icons/boxes.svg" />
+                        </div>
+                        <div>
+                            <h3>Containers &amp; orchestration</h3>
+                            <p>
+                                Containerized applications, service discovery, scaling and
+                                persistent storage.
+                            </p>
+                            <div class="stack">
+                                <span> Docker </span>
+                                <span> Docker Compose </span>
+                                <span> Kubernetes </span>
+                                <span> kubectl </span>
+                                <span> HPA </span>
+                                <span> Metrics Server </span>
+                                <span> Persistent Volumes </span>
+                                <span> Health Probes </span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="skill">
+                        <div aria-hidden="true" class="skillicon">
+                            <img alt="" src="assets/icons/layers.svg" />
+                        </div>
+                        <div>
+                            <h3>Infrastructure as Code</h3>
+                            <p>
+                                Declarative provisioning, infrastructure lifecycle and virtual
+                                machine automation.
+                            </p>
+                            <div class="stack">
+                                <span> Terraform </span>
+                                <span> HCL </span>
+                                <span> Terraform State </span>
+                                <span> Vagrant </span>
+                                <span> VirtualBox </span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="skill">
+                        <div aria-hidden="true" class="skillicon">
+                            <img alt="" src="assets/icons/git-branch.svg" />
+                        </div>
+                        <div>
+                            <h3>DevOps &amp; CI/CD</h3>
+                            <p>
+                                Version control, workflow automation and container image publishing.
+                            </p>
+                            <div class="stack">
+                                <span> Git </span>
+                                <span> GitHub </span>
+                                <span> GitHub Actions </span>
+                                <span> Docker Hub </span>
+                                <span> Build Automation </span>
+                                <span> YAML </span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="skill">
+                        <div aria-hidden="true" class="skillicon">
+                            <img alt="" src="assets/icons/code.svg" />
+                        </div>
+                        <div>
+                            <h3>Programming &amp; scripting</h3>
+                            <p>
+                                Application development, infrastructure scripts and API integration.
+                            </p>
+                            <div class="stack">
+                                <span> Python fundamentals </span>
+                                <span> Bash fundamentals </span>
+                                <span> PowerShell cmdlets </span>
+                                <span> PHP </span>
+                                <span> JavaScript </span>
+                                <span> HTML </span>
+                                <span> CSS </span>
+                                <span> JSON </span>
+                                <span> FastAPI </span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="skill">
+                        <div aria-hidden="true" class="skillicon">
+                            <img alt="" src="assets/icons/terminal.svg" />
+                        </div>
+                        <div>
+                            <h3>Linux &amp; systems</h3>
+                            <p>
+                                Server configuration, command-line operations and service
+                                management.
+                            </p>
+                            <div class="stack">
+                                <span> Ubuntu </span>
+                                <span> Linux CLI </span>
+                                <span> SSH </span>
+                                <span> systemd </span>
+                                <span> Apache </span>
+                                <span> WSL2 </span>
+                                <span> Virtual Machines </span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="skill">
+                        <div aria-hidden="true" class="skillicon">
+                            <img alt="" src="assets/icons/shield.svg" />
+                        </div>
+                        <div>
+                            <h3>Networking &amp; security</h3>
+                            <p>Network segmentation, connectivity and access control.</p>
+                            <div class="stack">
+                                <span> TCP/IP </span>
+                                <span> DNS </span>
+                                <span> Subnets </span>
+                                <span> Routing </span>
+                                <span> NAT </span>
+                                <span> Security Groups </span>
+                                <span> Bastion Hosts </span>
+                                <span> IAM Roles </span>
+                                <span> Kubernetes Secrets </span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="skill">
+                        <div aria-hidden="true" class="skillicon">
+                            <img alt="" src="assets/icons/database.svg" />
+                        </div>
+                        <div>
+                            <h3>Databases &amp; APIs</h3>
+                            <p>Data storage, backend services and programmatic cloud access.</p>
+                            <div class="stack">
+                                <span> PostgreSQL </span>
+                                <span> MySQL </span>
+                                <span> DynamoDB </span>
+                                <span> SQL </span>
+                                <span> REST APIs </span>
+                                <span> Flask </span>
+                                <span> Express.js </span>
+                                <span> Boto3 </span>
+                                <span> Postman </span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="skill">
+                        <div aria-hidden="true" class="skillicon">
+                            <img alt="" src="assets/icons/activity.svg" />
+                        </div>
+                        <div>
+                            <h3>Monitoring &amp; testing</h3>
+                            <p>Resource metrics, application validation and troubleshooting.</p>
+                            <div class="stack">
+                                <span> Kubernetes Metrics </span>
+                                <span> Container Logs </span>
+                                <span> Load Testing </span>
+                                <span> Python unittest </span>
+                                <span> Mocking </span>
+                                <span> API Testing </span>
+                                <span> Troubleshooting </span>
+                                <span> Technical Documentation </span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="skill">
+                        <div aria-hidden="true" class="skillicon">
+                            <img alt="" src="assets/icons/wrench.svg" />
+                        </div>
+                        <div>
+                            <h3>Development tools</h3>
+                            <p>Local development, cloud emulation and technical documentation.</p>
+                            <div class="stack">
+                                <span> VS Code </span>
+                                <span> AWS CLI </span>
+                                <span> Floci </span>
+                                <span> Docker Desktop </span>
+                                <span> draw.io </span>
+                                <span> GitHub Pages </span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="skill">
+                        <div aria-hidden="true" class="skillicon">
+                            <img alt="" src="assets/icons/support.svg" />
+                        </div>
+                        <div>
+                            <h3>IT support &amp; service operations</h3>
+                            <p>
+                                Professional user support, equipment diagnostics and technical
+                                documentation.
+                            </p>
+                            <div class="stack">
+                                <span> Microsoft 365 </span>
+                                <span> Outlook </span>
+                                <span> OneDrive </span>
+                                <span> Account Access </span>
+                                <span> Hardware Diagnostics </span>
+                                <span> Network Installation </span>
+                                <span> Knowledge Articles </span>
+                                <span> Intune (theory) </span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section class="section" id="about">
+                <div class="sectiontop">
+                    <div>
+                        <span class="mono"> Experience &amp; education </span>
+                        <h2>From networks to cloud.</h2>
+                    </div>
+                </div>
+                <div class="background">
+                    <article class="bio">
+                        <h3>From technical support to cloud engineering.</h3>
+                        <p>
+                            My professional experience in telecommunications and IT support includes
+                            network installation, equipment diagnostics, connectivity
+                            troubleshooting and Microsoft 365 support. I returned to Sheridan
+                            College to build on that foundation through cloud infrastructure,
+                            automation and distributed systems projects.
+                        </p>
+                        <p>
+                            I'm seeking a Summer 2027 co-op or internship in cloud engineering,
+                            infrastructure, DevOps or cloud operations, where I can contribute while
+                            learning from an experienced team.
+                        </p>
+                        <div class="actions">
+                            <a class="btn" href="https://github.com/CloudDevAJ"> View GitHub ↗ </a>
+                        </div>
+                    </article>
+                    <div class="timeline">
+                        <article>
+                            <div class="mono">Currently pursuing</div>
+                            <h3>Bachelor of Computer Science</h3>
+                            <p>
+                                Sheridan College · Degree Completion · Cloud Computing
+                                specialization
+                            </p>
+                        </article>
+                        <article>
+                            <div class="mono">May 2024 – July 2025</div>
+                            <h3>Technical Support Representative</h3>
+                            <p>
+                                Kelly Services · Microsoft 365 support, device diagnostics,
+                                connectivity troubleshooting and knowledge articles.
+                            </p>
+                        </article>
+                        <article>
+                            <div class="mono">March 2021 – April 2024</div>
+                            <h3>Telecommunications Maintenance Technician (Network Support)</h3>
+                            <p>
+                                Wirecomm Systems Inc. · Network installation, equipment diagnostics,
+                                performance testing and service restoration.
+                            </p>
+                        </article>
+                        <article>
+                            <div class="mono">Completed · 2020</div>
+                            <h3>Computer Systems Technician – Software Engineering (Honours)</h3>
+                            <p>Sheridan College</p>
+                        </article>
+                        <article>
+                            <div class="mono">Certification</div>
+                            <h3>CompTIA A+</h3>
+                            <p>CompTIA A+ · Valid through 2028</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section class="section" id="archive">
+                <div class="sectiontop">
+                    <div>
+                        <span class="mono"> Additional work </span>
+                        <h2>More hands-on projects.</h2>
+                    </div>
+                    <p class="sub">
+                        Supporting work in virtualization, Python automation, container delivery and
+                        cloud fundamentals.
+                    </p>
+                </div>
+                <div class="archive">
+                    <a href="https://github.com/CloudDevAJ/vagrant-three-tier-app">
+                        <span class="mono"> ↗ </span>
+                        <strong> Vagrant Three-Tier Application </strong>
+                        <span class="desc"> Multi-VM provisioning and networking </span>
+                        <span aria-hidden="true" class="arrow"> ↗ </span>
+                    </a>
+                    <a href="https://github.com/CloudDevAJ/floci-cloud-storage-manager">
+                        <span class="mono"> ↗ </span>
+                        <strong> Cloud Storage Manager </strong>
+                        <span class="desc"> Python CLI, Boto3 and unit tests </span>
+                        <span aria-hidden="true" class="arrow"> ↗ </span>
+                    </a>
+                    <a href="https://github.com/CloudDevAJ/nodejs-container-app">
+                        <span class="mono"> ↗ </span>
+                        <strong> Node.js Container App </strong>
+                        <span class="desc"> Docker image builds and publishing </span>
+                        <span aria-hidden="true" class="arrow"> ↗ </span>
+                    </a>
+                    <a href="https://github.com/CloudDevAJ/k8s-flask-deployment">
+                        <span class="mono"> ↗ </span>
+                        <strong> Kubernetes Flask Deployment </strong>
+                        <span class="desc"> Rollouts, rollback and self-healing </span>
+                        <span aria-hidden="true" class="arrow"> ↗ </span>
+                    </a>
+                    <a href="https://github.com/CloudDevAJ/aws-local-cloud-emulation">
+                        <span class="mono"> ↗ </span>
+                        <strong> AWS Local Cloud Emulation </strong>
+                        <span class="desc"> AWS CLI and SDK fundamentals </span>
+                        <span aria-hidden="true" class="arrow"> ↗ </span>
+                    </a>
+                </div>
+            </section>
+            <section aria-label="Co-op availability" class="section contact">
+                <div>
+                    <div class="mono" style="color: var(--secondary); margin-bottom: 7px">
+                        Summer 2027
+                    </div>
+                    <h2>Open to cloud co-op opportunities.</h2>
+                    <p>Explore my repositories, implementation notes and learning outcomes.</p>
+                </div>
+                <div class="actions">
+                    <a class="btn primary" href="https://github.com/CloudDevAJ"> GitHub ↗ </a>
+                </div>
+            </section>
+        </main>
+        <footer class="footer wrap">
+            <span> © 2026 Anuj Verma · Cloud Computing Portfolio </span>
+            <a href="#top"> Back to top ↑ </a>
+        </footer>
+        <dialog aria-labelledby="dialog-title" id="project-dialog">
+            <div class="dialoghead">
+                <div>
+                    <p class="mono" id="dialog-env"></p>
+                    <h2 id="dialog-title">Project architecture</h2>
+                </div>
+                <button aria-label="Close project details" class="close" id="close-dialog">
+                    ×
+                </button>
+            </div>
+            <div class="dialogbody">
+                <div aria-label="Project views" class="tabs">
+                    <button aria-pressed="true" class="view-tab" data-view="architecture">
+                        Architecture
+                    </button>
+                    <button aria-pressed="false" class="view-tab" data-view="evidence">
+                        Testing / preview
+                    </button>
+                    <div aria-label="Diagram zoom" class="zoom">
+                        <button aria-label="Zoom out" id="zoom-out">−</button>
+                        <button aria-label="Reset zoom" id="zoom-reset">100%</button>
+                        <button aria-label="Zoom in" id="zoom-in">+</button>
+                    </div>
+                </div>
+                <div class="viewer" id="viewer"></div>
+                <p class="viewer-note" id="viewer-note" role="status"></p>
+                <p class="detail" id="dialog-detail"></p>
+                <div class="limitation">
+                    <strong> Scope &amp; limitations: </strong>
+                    <span id="dialog-limit"> </span>
+                </div>
+                <div class="dialoglinks">
+                    <a href="https://github.com/CloudDevAJ" id="dialog-repo"> View repository ↗ </a>
+                    <a
+                        hidden=""
+                        href="https://github.com/CloudDevAJ"
+                        id="image-source"
+                        rel="noopener"
+                        target="_blank"
+                    >
+                        Open original image ↗
+                    </a>
+                </div>
+            </div>
+        </dialog>
+        <script defer="True" src="js/main.js"></script>
+    </body>
 </html>
